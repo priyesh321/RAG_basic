@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+.logfire/
+.DS_Store
+__pycache__/
+*.py[cod]
+/DATA/
+/processed_data/
